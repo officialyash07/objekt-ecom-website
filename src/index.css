@@ -1,0 +1,56 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+
+@import "tailwindcss";
+
+/* Font definitions */
+:root {
+    --font-heading: "Fraunces", serif;
+    --font-sans: "Inter", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Light theme (default) */
+:root,
+[data-theme="light"] {
+    --color-primary-bg: #f5f2ec;
+    --color-secondary-bg: #faf8f3;
+    --color-accent: #d26b4c;
+    --color-primary-txt: #0e0e0c;
+    --color-secondary-txt: #3a3a37;
+    --color-ternary-txt: #8a867d;
+
+    color-scheme: light;
+}
+
+/* Dark theme */
+[data-theme="dark"] {
+    --color-primary-bg: #0b0b0a;
+    --color-secondary-bg: #15140e;
+    --color-accent: #d26b4c;
+    --color-primary-txt: #ece7da;
+    --color-secondary-txt: #b6b1a1;
+    --color-ternary-txt: #686356;
+
+    color-scheme: dark;
+}
+
+@keyframes twinkle {
+    0% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 1;
+        transform: scale(1.4);
+    }
+
+    100% {
+        opacity: 0.2;
+        transform: scale(1);
+    }
+}
+
+.animate-twinkle {
+    animation: twinkle 3s ease-in-out infinite;
+}

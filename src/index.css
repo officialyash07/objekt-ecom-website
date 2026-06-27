@@ -18,6 +18,7 @@
     --color-primary-txt: #0e0e0c;
     --color-secondary-txt: #3a3a37;
     --color-ternary-txt: #8a867d;
+    --color-border: #e5e0d5;
 
     color-scheme: light;
 }
@@ -30,6 +31,7 @@
     --color-primary-txt: #ece7da;
     --color-secondary-txt: #b6b1a1;
     --color-ternary-txt: #686356;
+    --color-border: #25241f;
 
     color-scheme: dark;
 }
